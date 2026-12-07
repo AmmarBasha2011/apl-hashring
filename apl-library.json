@@ -1,0 +1,20 @@
+{
+  "name": "hashring",
+  "package": "hashring",
+  "version": "1.0.0",
+  "title": "مكتبة hashring — مكتبة hashring للغة APL للغة APL",
+  "description": "مكتبة hashring للغة APL. كلمات عربية للغة APL تلف حزمة hashring.",
+  "entry": "hashring_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hashring"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hashring"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hashring"
+}
